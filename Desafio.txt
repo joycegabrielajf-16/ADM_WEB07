@@ -1,0 +1,47 @@
+====================================================
+RELATÓRIO OFICIAL: DESAFIO TEMA 07 (20 QUESTÕES)
+Data: 08/12/2026, 15:33:04
+Acertos: 16 | Erros: 4 | Em branco: 0
+Aproveitamento: 80% • Pontuação: 2480 pts
+----------------------------------------------------
+Q01: [ACERTO] — 1. Múltipla Escolha
+      Resposta dada: Permite medir o desempenho real do conteúdo, tomar decisões informadas e otimizar continuamente a estratégia.
+Q02: [ACERTO] — 2. V/F
+      Resposta dada: Verdadeiro
+Q03: [ACERTO] — 3. Múltiplas Respostas
+      Resposta dada: Tempo gasto na página e taxa de rejeição | Taxa de abertura e de cliques em email | Taxa de retenção e taxa de conversão
+Q04: [ACERTO] — 4. Resposta Digitada
+      Resposta dada: smart
+Q05: [ACERTO] — 5. Resposta Numérica
+      Resposta dada: 4
+Q06: [ACERTO] — 6. Associação
+      Resposta dada: Todos os 4 pares corretos
+Q07: [ACERTO] — 7. Múltipla Escolha
+      Resposta dada: Gargalos em cada etapa da jornada do cliente e oportunidades de melhoria.
+Q08: [ACERTO] — 8. Classificação
+      Resposta dada: "Visualizações de página" → Alcance ✓ | "Compartilhamentos sociais" → Alcance ✓ | "Taxa de conversão em compra" → Conversão ✓ | "Taxa de cliques em CT
+Q09: [ERRO] — 9. Ordenação
+      Resposta dada: 1. Conscientização (descoberta da marca) → 2. Conversão (primeira compra ou cadastro) → 3. Fidelização (cliente recomenda e recompra) → 4. Consideraçã
+Q10: [ERRO] — 10. Hotspot
+      Resposta dada: Google Analytics
+Q11: [ACERTO] — 11. Caça ao Erro
+      Resposta dada: Linha 3: "Deve-se encerrar o teste assim que uma das versões estiver n..."
+Q12: [ACERTO] — 12. Múltipla Escolha
+      Resposta dada: (Receita − Custo) ÷ Custo × 100
+Q13: [ACERTO] — 13. Resposta Numérica
+      Resposta dada: 300
+Q14: [ACERTO] — 14. Completar Lacuna
+      Resposta dada: grau de conexão emocional
+Q15: [ACERTO] — 15. V/F
+      Resposta dada: Verdadeiro
+Q16: [ACERTO] — 16. Múltipla Escolha
+      Resposta dada: Desenvolver conteúdo único e envolvente, com abordagens criativas que se destaquem em meio à concorrência.
+Q17: [ERRO] — 17. Associação
+      Resposta dada: Todos os 4 pares corretos — 3 erro(s)
+Q18: [ERRO] — 18. Classificação
+      Resposta dada: "Corrigir erro ortográfico em título com " → Ação Estratégica ✗ (correto: Ação Imediata) | "Ajustar horário de postagem com base nos" → Ação Imediata 
+Q19: [ACERTO] — 19. Caça ao Erro
+      Resposta dada: Linha 3: "Todas as visualizações de página se convertem automaticament..."
+Q20: [ACERTO] — 20. Múltipla Escolha
+      Resposta dada: Buscar compreender os fatores subjacentes que impulsionam as mudanças, permitindo adaptação proativa.
+====================================================
